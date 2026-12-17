@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Data (large files, not stored in git)
+data/
+
+# Python & Jupyter temp files
+__pycache__/
+.ipynb_checkpoints/
+
+# Spark temp files
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
